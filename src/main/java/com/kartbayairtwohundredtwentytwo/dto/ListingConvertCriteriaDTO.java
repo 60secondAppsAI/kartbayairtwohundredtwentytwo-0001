@@ -1,0 +1,9 @@
+package com.kartbayairtwohundredtwentytwo.dto;
+
+import lombok.Getter;
+import lombok.Setter;
+
+@Getter @Setter
+public class ListingConvertCriteriaDTO {
+
+}
